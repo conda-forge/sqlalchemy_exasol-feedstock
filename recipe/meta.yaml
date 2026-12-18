@@ -1,5 +1,5 @@
 {% set name = "sqlalchemy_exasol" %}
-{% set version = "7.2.1" %}
+{% set version = "7.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 79ad62143a149e628dbc1341331315da2504a6b3e100e6669d1078dbfeffac61
+  sha256: cfe655c8dd0c3aa21ff70e544ad402f36c8e3440d31ee9f725532febf99bf0f7
 
 build:
   number: 0
